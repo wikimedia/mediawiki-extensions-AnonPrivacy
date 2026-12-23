@@ -1,8 +1,12 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"anonprivacy-anon": "گمنام"
+	"anonprivacy-desc": "گمنام ورتن آلیاں دے IP منتظماں توں سوا ہر کہیں توں لُکیندی ہے۔",
+	"anonprivacy-anon": "گمنام",
+	"action-anonprivacy": "حالیہ تبدیلیاں، صفحاں دیاں تاریخاں وغیرہ وچ IP ݙیکھو",
+	"right-anonprivacy": "حالیہ تبدیلیاں، صفحاں دیاں تاریخاں وغیرہ وچ IP ویکھو"
 }
